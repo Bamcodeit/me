@@ -1,0 +1,996 @@
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(129, 172, 166);
+    top: 0;
+    left: 0;
+
+}
+
+#second{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    left: 0;
+    border-radius: 19px;
+    top: 0;
+    background-color: rgb(107, 135, 155);
+}
+#greeting{
+    position: absolute;
+    right: 10px;
+    top: 10%;
+    color: white;
+
+   
+}
+
+#studentname{
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    width: 40%;
+    border: none;
+}
+
+#prin{
+       font-size: 15px;
+    position: absolute;
+    bottom: 3%;
+    right: 25px;
+    text-shadow: 2px 2px 4px rgba(138, 130, 130, 0.6);
+    color: white;
+}
+#principal{
+     position: absolute;
+     bottom: 2px;
+    right: 14px;
+    border-radius: 10px;
+    border: none;
+}
+#teach{
+     font-size: 15px;
+    position: absolute;
+    bottom: 3%;
+    left: 14px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.6);
+    color: white;
+}
+
+#teacher{
+    position: absolute;
+     bottom: 2px;
+    left: 14px;
+    width: 20%;
+    border-radius: 10px;
+    border: none;
+}
+
+
+
+
+#prin2{
+       font-size: 20px;
+    position: absolute;
+    bottom: 29px;
+    right: 25px;
+    text-shadow: 2px 2px 4px rgba(82, 80, 80, 0.6);
+    color: white;
+}
+
+#teacher2{
+    position: absolute;
+     bottom: -7px;
+    left: 26px;
+    width: 29%;
+   
+}
+#class:active{
+    background-color: rgb(255, 55, 0);
+    color: white;
+}
+#class{
+    position: absolute;
+    padding: 6px;
+    border-radius: 15px;
+    left: 4%;
+     border: none;
+}
+#table{
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    text-align: center;
+    padding: 10px;
+    width: 73%;
+    left: 26%;
+    top: 31%;
+    
+}
+#sub{
+    padding: 8px;
+    background-color: white;
+    border-radius: 18px;
+    width: 20%;
+    top: 27%;
+    position: absolute;
+}
+#logo{
+   position: absolute;
+   top: 0;
+    left: 44%;
+    height: 6%;
+}
+#ambrose{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.6);
+    color: white;
+}
+#v{
+    left: 40%;
+    top: 12%;
+    position: absolute;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.6);
+    color: white;
+}
+#subject{
+    position: absolute;
+    top: 40%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#total1{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+   
+    border: none
+
+}
+#grade1{
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    border: none
+
+}
+#remark1{
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    
+    border: none
+
+}
+
+#subject2{
+    position: absolute;
+    top: 47%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#t3{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 47%;
+    border: none
+
+}
+
+#tot2{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 47%;
+    border: none
+
+}
+#t4{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 47%;
+    border: none;
+
+}
+
+#e2{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 47%;
+    border: none;
+    text-align: center;
+    
+
+}
+
+#subject3b{
+   
+    text-align: center;
+    padding: 8px;
+     width: 20%;
+    background-color: rgb(104, 100, 123);
+    border-radius: 11px;
+}
+
+#t5{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 54%;
+    border: none
+
+}
+#t6{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 54%;
+    border: none;
+
+}
+
+#e3{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 54%;
+    border: none;
+    text-align: center;
+}
+#tot3{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 54%;
+    border: none;
+    text-align: center;
+}
+
+#subject4b{
+   
+     background-color: rgb(255, 255, 255);
+     width: 20%;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#total4{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    
+    border: none
+
+}
+#grade6{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+   
+    border: none;
+
+}
+
+#remark4{
+   
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+   
+    border: none;
+    text-align: center;
+    
+
+}
+#subject5b{
+    
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+     background-color: rgb(255, 255, 255);
+     width: 20%;
+}
+
+#total5{
+   
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none
+
+}
+#grade7{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+    
+    border: none;
+
+}
+
+#remark5{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none;
+    text-align: center;
+    
+
+}
+#subject6b{
+
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+     background-color: rgb(255, 255, 255);
+     width: 20%;
+}
+
+#total6{
+   
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+    
+    border: none
+
+}
+#grade8{
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none;
+
+}
+
+#remark6{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+  
+    border: none;
+    text-align: center;
+    
+
+}
+#subject7b{
+   
+  
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+     background-color: rgb(255, 255, 255);
+     width: 20%;
+    
+}
+
+#total7{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+    
+    border: none
+
+}
+#grade9{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none;
+
+}
+
+#remark7{
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none;
+    text-align: center;
+    
+
+}
+#subject8b{
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+    background-color: rgb(255, 255, 255);
+    width: 20%;
+}
+
+#total8{
+   
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none
+
+}
+#grade10{
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+    
+    border: none;
+
+}
+
+#remark8{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 20%;
+   
+    border: none;
+    text-align: center;
+    
+
+}
+#third{
+    position: absolute;
+    height: 100%;
+    width: 48%;
+    right: 0%;
+    top: 0;
+    border-radius: 18px;
+    background-color:rgba(72, 71, 71, 0.1);
+}
+#studentname2{
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    width: 40%;
+    border: none;
+}
+#class2:active{
+    background-color: rgb(255, 55, 0);
+    color: white;
+}
+#class2{
+    position: absolute;
+    padding: 6px;
+    border-radius: 15px;
+    left: 5%;
+     border: none;
+}
+#table2{
+    position: absolute;
+    background-color: rgb(235, 214, 165);
+    border-radius: 44px;
+    text-align: center;
+    padding: 8px;
+    width: 73%;
+    left: 16%;
+    top: 31%;
+    
+}
+/* #sub2{
+    padding: 8px;
+    background-color: white;
+    border-radius: 18px;
+    width: 20%;
+    top: 27%;
+    position: absolute;
+} */
+#logo2{
+   position: absolute;
+   top: 0;
+    right: 45%;
+    height: 6%;
+}
+#ambrose2{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.6);
+    color: white;
+}
+#v2{
+    right: 43%;
+    top: 12%;
+    position: absolute;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.6);
+    color: white;
+}
+#subjectb{
+    
+    text-align: center;
+    padding: 10px;
+    border-radius: 11px;
+    width: 20%;
+    background-color: rgb(255, 255, 255);
+}
+
+#t1{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 40%;
+    border: none
+
+}
+#tot1{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 40%;
+    border: none
+
+}
+#t2{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 40%;
+    border: none
+
+}
+#e1{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 40%;
+    border: none
+
+}
+
+#subjectb2{
+   width: 20%;
+    text-align: center;
+    width: 20%;
+    background-color: rgb(255, 255, 255);
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#total2{
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+   
+    border: none
+
+}
+#grade2{
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+   text-align: center;
+    border: none;
+
+}
+
+#remark2{
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    
+    border: none;
+    text-align: center;
+    
+
+}
+
+#subject3{
+    position: absolute;
+    top: 54%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+#total3{
+      width: 10%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    border: none ;
+    text-align: center;
+
+}
+#grade5{
+     text-align: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    border: none;
+
+}
+
+#remark3{
+    
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    border: none;
+    text-align: center;
+    
+
+}
+#subject4{
+    position: absolute;
+    top: 61%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+
+#t7{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 61%;
+    border: none
+
+}
+#t8{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 61%;
+    border: none;
+
+}
+
+#e4{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 61%;
+    border: none;
+    text-align: center;
+}
+#tot4{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 61%;
+    border: none;
+    text-align: center;
+}
+
+#subject5{
+    position: absolute;
+    top: 68%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#t9{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 68%;
+    border: none
+
+}
+#t10{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 68%;
+    border: none;
+
+}
+
+#e5{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 68%;
+    border: none;
+    text-align: center;
+}
+#tot5{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 68%;
+    border: none;
+    text-align: center;
+}
+
+#subject6{
+    position: absolute;
+    top: 75%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#t11{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 75%;
+    border: none
+
+}
+#t12{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 75%;
+    border: none;
+
+}
+
+#e6{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 75%;
+    border: none;
+    text-align: center;
+}
+#tot6{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 75%;
+    border: none;
+    text-align: center;
+}
+
+#subject7{
+    position: absolute;
+    top: 82%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#t13{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 82%;
+    border: none
+
+}
+#t14{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 82%;
+    border: none;
+
+}
+
+#e7{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 82%;
+    border: none;
+    text-align: center;
+}
+#tot7{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 82%;
+    border: none;
+    text-align: center;
+}
+
+#subject8{
+    position: absolute;
+    top: 89%;
+    left: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 11px;
+}
+
+#t15{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 27%;
+    top: 89%;
+    border: none
+
+}
+#t16{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    left: 48%;
+    top: 89%;
+    border: none;
+
+}
+
+#e8{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 20%;
+    top: 89%;
+    border: none;
+    text-align: center;
+}
+#tot8{
+     position: absolute;
+    background-color: rgb(255, 255, 255);
+    border-radius: 44px;
+    padding: 10px;
+    width: 10%;
+    right: 1%;
+    top: 89%;
+    border: none;
+    text-align: center;
+}
+#submit{
+    position: absolute;
+    padding: 3px;
+    bottom: 1%;
+    left: 45%;
+    background-color: rgb(207, 207, 240);
+}
+.bottomm{
+    position: absolute;
+    right: 32%;
+    width: 33%;
+    bottom: 1px;
+    color: rgb(212, 207, 199);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
